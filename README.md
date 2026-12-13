@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kailynne Hyojeen Kim
 
-<!--
-**kaily2ne/kaily2ne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ph.D. · Chief Architect · CEO**
 
-Here are some ideas to get you started:
+> **KAILYNNE** — *Kailynne with AI Launching You into the Next Noble Era*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Connect
+
+- **Email:** [kaily2ne@gmail.com](mailto:kaily2ne@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kaily2ne](https://www.linkedin.com/in/kaily2ne/)
+- **Brunchstory:** [brunch.co.kr/@kaily2ne](https://brunch.co.kr/@kaily2ne)
