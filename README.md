@@ -1,6 +1,6 @@
 # Kailynne Hyojeen Kim
 
-**Ph.D. · Chief Architect · CEO**
+**Ph.D. · Chief Architect · Founder**
 
 > **KAILYNNE** — *Kailynne with AI Launching You into the Next Noble Era*
 
