@@ -7,8 +7,10 @@ Currently researching Linux kernel memory management (`mm/`) and **CXL heterogen
 
 ---
 
+### 📌 Featured Project
+- **[`kaily2ne/lath`](https://github.com/kaily2ne/lath)** — **Local-First `LATH` AI Research & Self-Management OS Template** (`GEMINI.md` + `Obsidian` + `Git`, KR/EN)
+
 ### 🚧 Coming Soon
-- **`lath-research-os`** — Local-First AI Research & Self-Management OS template (`GEMINI.md` + `Obsidian` + `Git`) *(in preparation)*
 - **`linux-mm-cxl-labs`** — Hands-on kernel `mm/` (`folio`, `memory-tiers`, `ftrace`/`clangd`) & `gem5` CXL latency notes
 - **`kernel-core-guidebook`** — Linux kernel core internals & runnable examples for students and junior engineers
 
